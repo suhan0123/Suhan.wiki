@@ -8,12 +8,13 @@ The synchronous reset ensures that the flip-flop is reset only when it is safe t
 
 ## Example
 
-D flip flop with synchronous reset ensures that the reset signal is recognised only at the positive edge of the clock signal. 
+D flip flop with synchronous reset ensures that the reset signal is recognised only at the positive edge of the clock signal, That is reset is synchronous with clock. 
 ### circuit diagram
 <img src="https://user-images.githubusercontent.com/92175857/229480241-aef2c774-8776-41bf-919b-c1eee1dab610.png" width="500" height="500">
-<img src="https://user-images.githubusercontent.com/92175857/229480338-db1f38c5-c039-44e6-9f09-c8c6b3a0bec2.png" width="500" height="500">
 
-from the circuit diagram we can observe that we can implement synchronous reset for D flip flop by simply passing the input D and reset signal though AND gate , then giving output of AND gate as the input to the D flip flop. This arrangement ensures that whenever reset is 1 output of AND gate is 0 , since it is given as input to D flip flop the output of Flip flop will also be 0 at the positive edge and it remains 0 until reset becomes 0.
+![Screenshot 2023-04-03 161337](https://user-images.githubusercontent.com/92175857/229487799-73b0ea28-6cbd-4ab0-9e65-9eba69232002.png)
+
+from the circuit diagram we can observe that we can implement synchronous reset for D flip flop by simply passing the input D and reset signal though AND gate , then giving output of AND gate as the input to the D flip flop. This arrangement ensures that whenever reset is 1 output of AND gate is 0 , since it is given as input to D flip flop the output of Flip flop will also be 0 at the positive edge and it remains 0 until reset becomes 0 during another positive edge.
 
 ### Truth table
 CLK  | D  | R  | Qn | Qn+1
@@ -24,7 +25,7 @@ CLK  | D  | R  | Qn | Qn+1
 ### Timing diagram
 ![Screenshot 2023-04-03 152949](https://user-images.githubusercontent.com/92175857/229478258-59edaeca-5c78-4d80-81de-02573462ee6d.png)
 
-From the truth table and timing diagram we can observe that the output reset by reset signal only at the positive edge of the clock cycle, if reset signal is applied at other region except positive edge then flipflop will not respond to the reset signal
+From the truth table and timing diagram we can observe that the output will be reset by reset signal only at the positive edge of the clock cycle, if reset signal is applied at other region except positive edge then flipflop will not respond to the reset signal
  
 
 
