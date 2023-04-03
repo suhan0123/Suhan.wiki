@@ -13,7 +13,7 @@ D flip flop with synchronous reset ensures that the reset signal is recognised o
 <img src="https://user-images.githubusercontent.com/92175857/229480241-aef2c774-8776-41bf-919b-c1eee1dab610.png" width="500" height="500">
 <img src="https://user-images.githubusercontent.com/92175857/229480338-db1f38c5-c039-44e6-9f09-c8c6b3a0bec2.png" width="500" height="500">
 
-from the circuit diagram we can observe that 
+from the circuit diagram we can observe that we can implement synchronous reset for D flip flop by simply passing the input D and reset signal though AND gate , then giving output of AND gate as the input to the D flip flop. This arrangement ensures that whenever reset is 1 output of AND gate is 0 , since it is given as input to D flip flop the output of Flip flop will also be 0 at the positive edge and it remains 0 until reset becomes 0.
 
 ### Truth table
 CLK  | D  | R  | Qn | Qn+1
@@ -23,6 +23,8 @@ CLK  | D  | R  | Qn | Qn+1
 
 ### Timing diagram
 ![Screenshot 2023-04-03 152949](https://user-images.githubusercontent.com/92175857/229478258-59edaeca-5c78-4d80-81de-02573462ee6d.png)
+
+From the truth table and we can
  
 
 
