@@ -1,6 +1,6 @@
 # Synchronous Reset
 
-Synchronous reset is a technique used in digital circuits to reset the state of a circuit to a known state at a specific point in time, synchronized with a clock signal. In synchronous reset, a reset signal is applied to the circuit, but the circuit does not immediately change its state. Instead, the reset signal is synchronized with the clock signal, and the reset operation occurs only at the rising or falling edge of the clock signal.
+Synchronous reset is a technique used in digital circuits to reset the state of a circuit to a Zero, synchronized with a clock signal. In synchronous reset, a reset signal is applied to the circuit, but the circuit does not immediately change its state. Instead, the reset signal is synchronized with the clock signal, and the reset operation occurs only at the rising or falling edge of the clock signal.
 
 ## Why we require it?
 The advantage of using synchronous reset is that it avoids problems that can occur with asynchronous reset, where the reset signal can arrive at any time, leading to unpredictable behavior or glitches in the circuit. With synchronous reset, the reset signal is synchronized with the clock signal, ensuring that the reset operation occurs at a well-defined time and that the circuit behaves predictably.
