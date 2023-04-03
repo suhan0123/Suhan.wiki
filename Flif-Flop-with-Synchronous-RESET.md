@@ -10,7 +10,7 @@ The synchronous reset ensures that the flip-flop is reset only when it is safe t
 
 D flip flop with synchronous reset ensures that the reset signal is recognised only at the positive edge of the clock signal, That is reset is synchronous with clock. 
 ### circuit diagram
-<img src="https://user-images.githubusercontent.com/92175857/229480241-aef2c774-8776-41bf-919b-c1eee1dab610.png" width="500" height="500">
+<img src="https://user-images.githubusercontent.com/92175857/229480241-aef2c774-8776-41bf-919b-c1eee1dab610.png" width="300" height="300">
 
 ![Screenshot 2023-04-03 161337](https://user-images.githubusercontent.com/92175857/229487799-73b0ea28-6cbd-4ab0-9e65-9eba69232002.png)
 
