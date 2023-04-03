@@ -24,7 +24,7 @@ CLK  | D  | R  | Qn | Qn+1
 ### Timing diagram
 ![Screenshot 2023-04-03 152949](https://user-images.githubusercontent.com/92175857/229478258-59edaeca-5c78-4d80-81de-02573462ee6d.png)
 
-From the truth table and we can
+From the truth table and timing diagram we can observe that the output reset by reset signal only at the positive edge of the clock cycle, if reset signal is applied at other region except positive edge then flipflop will not respond to the reset signal
  
 
 
