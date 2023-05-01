@@ -50,7 +50,8 @@
 # TRANSISTOR
 * Transistor Level implementation of Boolean Equation.
 * CMOS logic circuit implemented at the transistor level along with a design method for the implementation of CMOS combinational logic circuits
-MASK
+
+# MASK
 * MASK is useful to fabricate ICs.
 * Each Mask represents circuits/device parts on each layer of fabrication and to fabricate it on silicon we expose it to UV light.
 * Proper alignment should be there between a wafer and mask then remove the unwanted area in that layer.
