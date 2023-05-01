@@ -32,3 +32,17 @@ The outermost circle represents highest level of abstraction, while as we move t
 
 In the helical structure, designers start with the highest-level algorithm and carry out systematic transformations towards the innermost point of the structure, translating the design from the algorithm to processors, chip floor plans, finite state machines, registers and ALUs, modules, netlists, logic cells, and finally, transistors and polygons. The helical structure is a more natural representation of the top-down design process and reflects the steps that designers actually follow.
 [For more information on different terminology in above diagram click here](https://github.com/suhan0123/Suhan/wiki/Different-terminology)
+
+# Behavioral Representation
+* Behavioral representation is a type of design representation that describes the functional behavior of a system, without specifying how the system is physically implemented. 
+* Specifies how a particular design should respond to a given set of in  puts.
+* One of the advantages of using behavioral representation is that it allows designers to work at a high level of abstraction, without getting bogged down in the details of implementation. This can be especially useful in the early stages of the design process, when designers are still exploring different options and trying to identify the most effective solution.
+* Some examples for Behavioral representation are Boollean equation, Tables of input and output values, Algorithm
+## Example: Full Adder
+It has 3 input A,B and Cin and two output sum, carry
+![full-adder](https://user-images.githubusercontent.com/92175857/235475771-2d76ca81-dca5-4db9-953f-ebdba924b15c.png)
+
+### Verilog code in behavioral level in terms of boolian expression:
+  
+
+   
