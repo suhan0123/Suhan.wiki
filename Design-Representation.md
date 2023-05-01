@@ -43,6 +43,25 @@ It has 3 input A,B and Cin and two output sum, carry
 ![full-adder](https://user-images.githubusercontent.com/92175857/235475771-2d76ca81-dca5-4db9-953f-ebdba924b15c.png)
 
 ### Verilog code in behavioral level in terms of boolian expression:
+
+![Screenshot 2023-05-01 212526](https://user-images.githubusercontent.com/92175857/235483503-c54ae588-03cc-4126-bda2-b06ab6d7f42a.png)
+
+### Test bench
+
+![Screenshot 2023-05-01 212643](https://user-images.githubusercontent.com/92175857/235483591-99156bab-e8ef-49b4-b90e-0bf751590cc4.png)
+
+### Waveform
+
+![Screenshot 2023-05-01 212721](https://user-images.githubusercontent.com/92175857/235483771-2dec676f-d966-4482-b481-7c2e07fcc979.png)
+
+### RTL synthesis
+
+![Screenshot 2023-05-01 212948](https://user-images.githubusercontent.com/92175857/235483918-14926942-2849-48e4-bbed-c0819167af41.png)
+
+
+
+
+
   
 
    
