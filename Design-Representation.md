@@ -13,6 +13,22 @@ It represents the physical implementation of the design using components such as
 # Y diagram
 The Y-diagram is a way to represent the different viewpoints or design representations of a hardware design, including the behavioral domain, structural domain, and physical domain. The Y-diagram itself has a shape of a Y, with each branch representing one of the three domains. The point where the three branches meet represents the complete design, taking into account all three viewpoints.
 
+![Untitled Diagram drawio (1)](https://user-images.githubusercontent.com/92175857/235459064-d342feb0-fb46-44d3-af9a-efb8ad58b88d.png)
+
 The each branch of the Y represents a different level of abstraction. The behavioral domain is the highest level of abstraction, while the structural domain is at a lower level of abstraction, and the physical domain is the lowest level of abstraction. As we move from the behavioral domain to the physical domain, we are moving closer to the actual implementation of the design
 
+## There is two ways of representing Y diagram
+1. Concentric circle
+The concentric circle representation involves drawing circles to represent the different levels of abstraction in the design, starting from the highest level of system behavior down to the lowest level of physical components.
 
+![y_chart](https://user-images.githubusercontent.com/92175857/235463900-b791f44b-31fd-40ad-91be-71c2f6b2d0c5.jpg)
+
+The outermost circle represents highest level of abstraction, while as we move to inner most circle the design becomes more refined.
+
+2. Helical structure
+ The helical structure, on the other hand, is a more practical representation of the design process that designers follow in practice.
+
+![y_chart](https://user-images.githubusercontent.com/92175857/235464774-6edd90f5-aa59-4e25-847d-345d7d4a0e6a.png)
+
+In the helical structure, designers start with the highest-level algorithm and carry out systematic transformations towards the innermost point of the structure, translating the design from the algorithm to processors, chip floor plans, finite state machines, registers and ALUs, modules, netlists, logic cells, and finally, transistors and polygons. The helical structure is a more natural representation of the top-down design process and reflects the steps that designers actually follow.
+Different terminology in above 
