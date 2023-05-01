@@ -58,6 +58,9 @@ It has 3 input A,B and Cin and two output sum, carry
 
 ![Screenshot 2023-05-01 212948](https://user-images.githubusercontent.com/92175857/235483918-14926942-2849-48e4-bbed-c0819167af41.png)
 
+# Structural representation
+
+
 
 
 
