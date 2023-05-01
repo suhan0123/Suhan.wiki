@@ -31,4 +31,4 @@ The outermost circle represents highest level of abstraction, while as we move t
 ![y_chart](https://user-images.githubusercontent.com/92175857/235464774-6edd90f5-aa59-4e25-847d-345d7d4a0e6a.png)
 
 In the helical structure, designers start with the highest-level algorithm and carry out systematic transformations towards the innermost point of the structure, translating the design from the algorithm to processors, chip floor plans, finite state machines, registers and ALUs, modules, netlists, logic cells, and finally, transistors and polygons. The helical structure is a more natural representation of the top-down design process and reflects the steps that designers actually follow.
-Different terminology in above 
+[For more information on different terminology in above diagram click here](https://github.com/suhan0123/Suhan/wiki/Different-terminology)
