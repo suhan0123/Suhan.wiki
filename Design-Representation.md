@@ -54,11 +54,29 @@ It has 3 input A,B and Cin and two output sum, carry
 
 ![Screenshot 2023-05-01 212721](https://user-images.githubusercontent.com/92175857/235483771-2dec676f-d966-4482-b481-7c2e07fcc979.png)
 
-### RTL synthesis
+### synthesis
 
 ![Screenshot 2023-05-01 212948](https://user-images.githubusercontent.com/92175857/235483918-14926942-2849-48e4-bbed-c0819167af41.png)
 
 # Structural representation
+* It requires Knowledge of how components are interconnected
+
+## Example Full Adder
+
+![full-adder-circuit](https://user-images.githubusercontent.com/92175857/235558473-417e78f2-f9d4-47b7-be76-4b52b5b21915.png)
+
+### Gate level verilog Code
+![Screenshot 2023-05-02 063602](https://user-images.githubusercontent.com/92175857/235558608-65599fd1-1525-42c0-aaa7-8cef197fabe7.png)
+
+### Waveforms
+
+![Screenshot 2023-05-01 220855](https://user-images.githubusercontent.com/92175857/235558758-5677fae3-08c6-4bfd-b8b8-cd85d85a669b.png)
+
+### Synthesis
+
+![Screenshot 2023-05-01 220714](https://user-images.githubusercontent.com/92175857/235558803-e7b9a42c-5155-4b53-bfe0-4de96f0fac5a.png)
+
+  
 
 
 
