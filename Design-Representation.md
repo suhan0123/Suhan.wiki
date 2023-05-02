@@ -48,7 +48,7 @@ It has 3 input A,B and Cin and two output sum, carry
 
 ### Test bench
 
-![Screenshot 2023-05-01 212643](https://user-images.githubusercontent.com/92175857/235483591-99156bab-e8ef-49b4-b90e-0bf751590cc4.png)
+![Screenshot 2023-05-02 101848](https://user-images.githubusercontent.com/92175857/235581862-98ae2b11-737d-45cc-8872-f20c3752198f.png)
 
 ### Waveform
 
