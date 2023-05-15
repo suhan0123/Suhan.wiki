@@ -44,7 +44,21 @@ It has 3 input A,B and Cin and two output sum, carry
 
 ### Verilog code in behavioral level in terms of boolian expression:
 
-![Screenshot 2023-05-01 212526](https://user-images.githubusercontent.com/92175857/235483503-c54ae588-03cc-4126-bda2-b06ab6d7f42a.png)
+```verilog
+module full_adder(
+  input A, 
+  input B, 
+  input Cin, 
+  output  Sum, 
+  output  Carry
+);
+  //Boolian expression for Sum
+  assign Sum = In1 ^ In2 ^ Cin;
+  //Boolian expression for Carry
+  assign Cout = (A & B) | (A & Cin) | (Cin & B);
+
+endmodule
+````
 
 ### Test bench
 
