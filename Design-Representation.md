@@ -85,7 +85,6 @@ module testbench();
 
 endmodule
 ```
-Certainly! Here's a point-by-point explanation of the testbench code:
 
 1. The testbench module is declared using the module keyword: module testbench();
 
