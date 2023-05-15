@@ -87,24 +87,24 @@ endmodule
 ```
 Certainly! Here's a point-by-point explanation of the testbench code:
 
-1. The testbench module is declared using the `module` keyword: `module testbench();`
+1. The testbench module is declared using the module keyword: module testbench();
 
 2. Registers and wires are declared to connect to the inputs and outputs of the full adder module:
-   * reg A, B, Cin;` declares three registers `A`, `B`, and `Cin` to store input values.
-   * wire Sum, Carry;` declares two wires `Sum` and `Carry` to connect to the output ports of the full adder.
+   * reg A, B, Cin; declares three registers A, B, and Cin to store input values.
+   * wire Sum, Carry; declares two wires Sum and Carry to connect to the output ports of the full adder.
 
 3. The full adder module is instantiated within the testbench module:
-   * full_adder FA(A, B, Cin, Sum, Carry);` instantiates the `full_adder` module and connects its input and output ports to the corresponding registers and wires.
+   * full_adder FA(A, B, Cin, Sum, Carry); instantiates the full_adder module and connects its input and output ports to the corresponding registers and wires.
 
-4. Input values are applied to the registers using an `initial` block:
-   * initial begin` marks the start of the initial block.
-   * A = 0; B = 0; Cin = 0;` initializes the input registers `A`, `B`, and `Cin` with the value 0.
-   * #5 A = 1;` after a delay of 5 simulation time units, the value of `A` is changed to 1.
-   * #5 B = 1;` after another delay of 5 simulation time units, the value of `B` is changed to 1.
-   * #5 Cin = 1;` after yet another delay of 5 simulation time units, the value of `Cin` is changed to 1.
-   * #5 $finish;` after another delay of 5 simulation time units, the simulation is terminated using the `$finish` system task.
+4. Input values are applied to the registers using an initial block:
+   * initial begin marks the start of the initial block.
+   * A = 0; B = 0; Cin = 0; initializes the input registers A, B, and Cin with the value 0.
+   * #5 A = 1; after a delay of 5 simulation time units, the value of A is changed to 1.
+   * #5 B = 1; after another delay of 5 simulation time units, the value of B is changed to 1.
+   * #5 Cin = 1; after yet another delay of 5 simulation time units, the value of Cin is changed to 1.
+   * #5 $finish; after another delay of 5 simulation time units, the simulation is terminated using the $finish system task.
 
-5. The `endmodule` statement marks the end of the testbench module.
+5. The endmodule statement marks the end of the testbench module.
 
 ### Waveform
 
