@@ -48,7 +48,25 @@ It has 3 input A,B and Cin and two output sum, carry
 
 ### Test bench
 
-![Screenshot 2023-05-02 101848](https://user-images.githubusercontent.com/92175857/235581862-98ae2b11-737d-45cc-8872-f20c3752198f.png)
+```verilog
+module testbench();
+  reg A, B, Cin;
+  wire Sum, Carry;
+
+  // Instantiate the full adder
+  full_adder FA(A, B, Cin, Sum, Carry);
+
+  // Apply input values
+  initial begin
+    A = 0; B = 0; Cin = 0;
+    #5 A = 1;
+    #5 B = 1;
+    #5 Cin = 1;
+    #5 $finish;
+  end
+
+endmodule
+```
 
 ### Waveform
 
@@ -66,7 +84,21 @@ It has 3 input A,B and Cin and two output sum, carry
 ![full-adder-circuit](https://user-images.githubusercontent.com/92175857/235558473-417e78f2-f9d4-47b7-be76-4b52b5b21915.png)
 
 ### Gate level verilog Code
-![Screenshot 2023-05-02 063602](https://user-images.githubusercontent.com/92175857/235558608-65599fd1-1525-42c0-aaa7-8cef197fabe7.png)
+```verilog
+module full_adder(A, B, Cin, Sum, Cout);
+    input A, B, Cin;
+    output Sum, Cout;
+    //Intermediate wire
+    wire x1, x2, x3;
+    //Gate level discription of full adder
+    xor(x1, A, B);      
+    xor(Sum, x1, Cin);  
+    and(x2, A, B);      
+    and(x3, x1, Cin);   
+    or(Cout, x2, x3);     
+         
+endmodule
+```
 
 ### Waveforms
 
