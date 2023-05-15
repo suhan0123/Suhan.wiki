@@ -59,6 +59,9 @@ module full_adder(
 
 endmodule
 ````
+* This Verilog code represents a behavioral-level implementation of a full adder module. A full adder is a combinational circuit that adds three inputs: A, B, and Cin (carry-in), and produces two outputs: Sum (the sum of the three inputs) and Carry (the carry-out).
+* This code defines a module named full_adder with five ports: A, B, Cin, Sum, and Carry. A, B, and Cin are input ports, while Sum and Carry are output ports.
+* In behavioral level code for full adder the behavior of adder is specified in the code using the Boolian equation of Sum and Carry
 
 ### Test bench
 
