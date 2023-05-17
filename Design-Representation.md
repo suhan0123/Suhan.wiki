@@ -53,7 +53,7 @@ module full_adder(
   output  Carry
 );
   //Boolian expression for Sum
-  assign Sum = In1 ^ In2 ^ Cin;
+  assign Sum = A ^ B ^ Cin;
   //Boolian expression for Carry
   assign Cout = (A & B) | (A & Cin) | (Cin & B);
 
