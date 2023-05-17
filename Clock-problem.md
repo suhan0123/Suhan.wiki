@@ -15,6 +15,10 @@
 2. Setup and hold check violation.
 > T<sub>FF</sub>+T<sub>comb</sub> < T<sub>cycle</sub>-T<sub>setup</sub>+T<sub>skew</sub>
 * As it can be seen in above equation positive clock skew helps the setup time.
+> T<sub>FF</sub>+T<sub>comb</sub> > T<sub>hold</sub>+T<sub>skew</sub>
+* As it can seen in the above equation positive skew is not good for hold time.
+
+Zero clock skew may not be always desired in a chip, because millions of sequential elements switching simultaneously may create a hotspot which may cause the chip to break down. 
 
 
 
