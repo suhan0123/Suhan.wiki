@@ -145,6 +145,91 @@ endmodule
 
 ![Screenshot 2023-05-01 220714](https://user-images.githubusercontent.com/92175857/235558803-e7b9a42c-5155-4b53-bfe0-4de96f0fac5a.png)
 
+## Example: 4-bit ripple carry adder
+
+![Screenshot 2023-05-17 142327](https://github.com/suhan0123/Suhan/assets/92175857/b464bb0d-d64b-46be-948e-4f0973ed40c0)
+
+```verilog
+// Behavioral level code for single block of full adder 
+module full_adder(
+  input In1, 
+  input In2, 
+  input Cin, 
+  output  Sum, 
+  output  Cout
+);
+  //Boolian expression for sum
+  assign Sum = In1 ^ In2 ^ Cin;
+  //Boolian expression for cary
+  assign Cout = (In1 & In2) | (In2 & Cin) | (Cin & In1);
+
+endmodule
+
+// Structural level code representing interconnection between full adder blocks
+module Adder4bit(A,B,Cin,Sum,Cout);
+  input  [3:0]  A,B;
+  input         Cin;
+  output  [3:0] Sum;
+  output        Cout;
+  wire [2:0] transferC;
+  full_adder FA1 ( .In1(A[0]),.In2(B[0]),.Cin(Cin),.Sum(Sum[0]),.Cout(transferC[0]));
+  full_adder FA2 ( .In1(A[1]),.In2(B[1]),.Cin(transferC[0]),.Sum(Sum[1]),.Cout(transferC[1]));
+  full_adder FA3 ( .In1(A[2]),.In2(B[2]),.Cin(transferC[1]),.Sum(Sum[2]),.Cout(transferC[2]));
+  full_adder FA4 ( .In1(A[3]),.In2(B[3]),.Cin(transferC[2]),.Sum(Sum[3]),.Cout(Cout));
+
+endmodule  
+```
+The above code is a combination of behavioral and structural level, the full adder block is represented in the behavioral level and the connection between four full adder blocks is represented in the structural level.
+## Test bench
+```verilog
+`timescale 1ns / 1p
+module Adder4bit_tb;
+   // Inputs
+   reg [3:0] A;
+   reg [3:0] B;
+   reg Cin;
+   // Outputs
+   wire [3:0] Sum;
+   wire Cout;
+   
+// Instantiate the Unit Under Test (UUT)
+  Adder4bit uut (.A(A),.B(B),.Cin(Cin),.Sum(Sum),.Cout(Cout));
+  initial begin
+    // Initialize Inputs
+    A    = 4'b0;
+    B    = 4'b0;
+    Cin  = 4'b0;
+    // Wait 100 ns for global reset to finish
+    #100;
+    // Add stimulus here
+    A    = 4'd1;
+    B    = 4'd2;
+    Cin  = 4'b0;
+    #100;
+    A    = 4'd2;
+    B    = 4'd2;
+    Cin  = 4'b0;
+    #100;
+    A    = 4'd2;
+    B    = 4'd3;
+    Cin  = 4'b0;
+    #100;
+    A    = 4'd1;
+    B    = 4'd1;
+    Cin  = 4'b1;
+    #100;
+    A    = 4'd9;
+    B    = 4'd9;
+    Cin  = 4'b0; 
+    #100 $finish;
+  end
+endmodule
+```
+  
+
+
+
+
   
 
 
