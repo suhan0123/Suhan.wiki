@@ -111,7 +111,7 @@ endmodule
 
 ### synthesis
 
-![Screenshot 2023-05-01 212948](https://user-images.githubusercontent.com/92175857/235483918-14926942-2849-48e4-bbed-c0819167af41.png)
+![beh_aader](https://github.com/suhan0123/Suhan/assets/92175857/3ebc79ea-5d3d-4d85-9370-1d75e991fad0)
 
 # Structural representation
 * It requires Knowledge of how components are interconnected
@@ -143,7 +143,7 @@ endmodule
 
 ### Synthesis
 
-![Screenshot 2023-05-01 220714](https://user-images.githubusercontent.com/92175857/235558803-e7b9a42c-5155-4b53-bfe0-4de96f0fac5a.png)
+![str_adder](https://github.com/suhan0123/Suhan/assets/92175857/c194e12a-4ba7-4751-b895-39115a56f4eb)
 
 ## Example: 4-bit ripple carry adder
 
@@ -225,6 +225,14 @@ module Adder4bit_tb;
   end
 endmodule
 ```
+## Waveform:
+
+![ripple_wave](https://github.com/suhan0123/Suhan/assets/92175857/9f759977-ca98-43b0-9566-f185bc121e6b)
+
+## Synthesis:
+
+![ripple_rtl](https://github.com/suhan0123/Suhan/assets/92175857/dabf0194-9828-4ad4-93e1-8d55683bfe00)
+
   
 
 
