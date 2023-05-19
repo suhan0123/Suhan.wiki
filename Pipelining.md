@@ -33,7 +33,7 @@
 * To specify a register address, 4 bits are required. This means that the register addresses can range from 0 to 15.
 * The register addresses "rs1", "rs2", and "rd" provided in the problem statement are assumed to be 4-bit values representing the addresses of the source and destination registers.
 
-## Register Read and Write:
+### Register Read and Write:
 * The pipeline can perform 2 register reads and 1 register write every clock cycle.
 * During the register read stage, two register values can be simultaneously accessed and read from the register bank in a single clock cycle.
 * During the register write stage, one value can be written back to the register bank.
