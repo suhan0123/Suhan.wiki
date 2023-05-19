@@ -15,7 +15,7 @@
 
 # FINITE STATE MACHINE (FSM)
 * FSMs are structurally implemented with functional modules such as registers.
-*A finite-state machine (FSM) or finite-state automaton (FSA), finite automaton, or simply a state machine, is a mathematical model of computation
+* A finite-state machine (FSM) or finite-state automaton (FSA), finite automaton, or simply a state machine, is a mathematical model of computation
 * The FSM can change from one state to another in response to some external inputs
 
 # REGISTER ALU
